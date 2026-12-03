@@ -1,0 +1,9 @@
+{
+  "name": "OrcaGold أوركا جولد",
+  "description": "مواقع الأفلام والمسلسلات العربية والأجنبية من نواة OrcaGold — تنكّر شبكي كامل ودرع كلاودفلير مدمج",
+  "iconUrl": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/refs/heads/main/icon.png",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/refs/heads/builds/plugins.json"
+  ]
+}
