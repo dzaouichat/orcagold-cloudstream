@@ -1,0 +1,172 @@
+name: Build
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Source
+        uses: actions/checkout@v4
+        with:
+          path: "src"
+          fetch-depth: 0
+
+      - name: Checkout or Create Builds Branch
+        working-directory: ${{ github.workspace }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+
+          BUILDS_URL="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+
+          echo "Checking if builds branch exists..."
+
+          if git ls-remote --exit-code --heads "$BUILDS_URL" builds >/dev/null 2>&1; then
+            echo "builds branch exists."
+
+            git clone \
+              --branch builds \
+              --single-branch \
+              "$BUILDS_URL" \
+              builds
+
+          else
+            echo "builds branch does not exist."
+            echo "Creating builds branch..."
+
+            mkdir -p builds
+            cd builds
+
+            git init
+            git config user.email "actions@github.com"
+            git config user.name "GitHub Actions"
+
+            git remote add origin "$BUILDS_URL"
+
+            git checkout --orphan builds
+
+            touch .gitkeep
+            git add .gitkeep
+            git commit -m "Initialize builds branch"
+
+            git push origin builds
+
+            echo "builds branch created successfully."
+          fi
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v5.2.0
+        with:
+          distribution: "temurin"
+          java-version: 17
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.13"
+
+      - name: Setup Android SDK
+        run: |
+          export ANDROID_HOME="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
+          yes | sdkmanager --licenses
+
+      - name: Auto-increment version for modified plugins only
+        working-directory: "src"
+        shell: python
+        run: |
+          import os
+          import re
+          import subprocess
+
+          version_pattern = re.compile(r'(\bversion\s*=\s*)(\d+)')
+
+          try:
+              diff_output = subprocess.check_output(
+                  ["git", "diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD"],
+                  text=True
+              ).strip().splitlines()
+          except Exception as e:
+              print(f"Error fetching git diff: {e}")
+              diff_output = []
+
+          print(f"Files changed in this commit: {diff_output}")
+
+          changed_plugin_dirs = set()
+          for path in diff_output:
+              parts = os.path.normpath(path).split(os.sep)
+              if len(parts) > 1:
+                  changed_plugin_dirs.add(parts[0])
+
+          print(f"Plugins detected with changes: {changed_plugin_dirs}")
+
+          for root, dirs, files in os.walk('.'):
+              dirs[:] = [d for d in dirs if not d.startswith('.')]
+              for file in files:
+                  if file == 'build.gradle.kts':
+                      file_path = os.path.join(root, file)
+                      norm_path = os.path.normpath(file_path)
+                      parts = norm_path.split(os.sep)
+
+                      plugin_dir = parts[1] if len(parts) > 1 and parts[0] == '.' else parts[0]
+
+                      if plugin_dir in changed_plugin_dirs:
+                          try:
+                              with open(file_path, 'r', encoding='utf-8') as f:
+                                  content = f.read()
+
+                              def increment(match):
+                                  prefix = match.group(1)
+                                  current_ver = int(match.group(2))
+                                  new_ver = current_ver + 1
+                                  print(f"Bumping version in [{plugin_dir}] -> {file_path}: {current_ver} to {new_ver}")
+                                  return f"{prefix}{new_ver}"
+
+                              new_content = version_pattern.sub(increment, content)
+
+                              if new_content != content:
+                                  with open(file_path, 'w', encoding='utf-8') as f:
+                                      f.write(new_content)
+
+                          except Exception as e:
+                              print(f"Error updating {file_path}: {e}")
+                      else:
+                          print(f"Skipping unchanged plugin: {plugin_dir}")
+
+      - name: Build Plugins
+        working-directory: "src"
+        run: |
+          # ★ كل دليل فيه build.gradle.kts (عدا نواة OrcaCore) = إضافة
+          MODULES=$(for d in */ ; do d="${d%/}" ; \
+            [ -f "$d/build.gradle.kts" ] && [ "$d" != "OrcaCore" ] && printf ":%s:make " "$d" ; done)
+          echo "Building modules: $MODULES"
+          gradle $MODULES makePluginsJson --no-daemon --stacktrace
+
+      - name: Copy Files to Builds Branch
+        working-directory: "src"
+        run: |
+          mkdir -p builds
+          find . -name "*.cs3" -exec cp {} ../builds/ \;
+          if [ -f plugins.json ]; then cp plugins.json ../builds/plugins.json; fi
+          if [ -f build/plugins.json ]; then cp build/plugins.json ../builds/plugins.json; fi
+
+      - name: Push to Builds Branch
+        working-directory: "builds"
+        run: |
+          git config user.email "actions@github.com"
+          git config user.name "GitHub Actions"
+          git add . || true
+          git commit -m "Build plugins $(date --iso-8601=seconds)" --allow-empty || true
+          git branch -D builds || true
+          git checkout -b builds || true
+          git push -f origin builds

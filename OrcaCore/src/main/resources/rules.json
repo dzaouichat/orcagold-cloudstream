@@ -1,0 +1,373 @@
+{
+  "version": 46,
+  "updatedAt": "2026-11-25 V1.0.98: 8 نطاقات مهاجرة (topcinemaa.tv/laroza1.study/sh4u.shop/1xb.txcima.com/kermalk.cloud/egy.bet/3isk.news/hd1.brstej.com)",
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+  },
+  "ttlRefreshMarginSeconds": 30,
+  "requestTimeoutSeconds": 20,
+  "sites": {
+    "akwam": {
+      "enabled": true,
+      "domain": "akwam.ss",
+      "referer": "https://akwam.ss/",
+      "searchPath": "/search?q={q}",
+      "qualityBySubdomain": {
+        "s202d1": "720p",
+        "s203d1": "480p",
+        "s204d1": "1080p"
+      }
+    },
+    "alooytv": {
+      "enabled": true,
+      "domain": "alooytv16.com",
+      "referer": "https://alooytv16.com/",
+      "searchPath": "/search?q={q}"
+    },
+    "topcinema": {
+      "enabled": true,
+      "domain": "topcinemaa.tv",
+      "searchPath": "/search/?query={q}",
+      "referer": "https://topcinemaa.tv/"
+    },
+    "frenchstream": {
+      "enabled": true,
+      "domain": "french-stream.net",
+      "domain2": "w16.french-manga.net",
+      "searchPath": "/engine/ajax/search.php"
+    },
+    "carateen": {
+      "enabled": true,
+      "domain": "carateen.tv",
+      "apiKey": "7annaba3l_loves_crypto_safe_key!"
+    },
+    "witanime": {
+      "enabled": true,
+      "domain": "ristoanime.cc",
+      "referer": "https://ristoanime.cc/",
+      "searchPath": "/?s={q}"
+    },
+    "phoenix": {
+      "enabled": true,
+      "domain": "anime-phoenix.com",
+      "referer": "https://anime-phoenix.com/"
+    },
+    "lodynet": {
+      "enabled": true,
+      "domain": "lodynet.top",
+      "referer": "https://lodynet.top/",
+      "searchPath": "/?s={q}"
+    },
+    "tuktuk": {
+      "enabled": true,
+      "domain": "tuktukcinemas.com",
+      "referer": "https://tuktukcinemas.com/",
+      "searchPath": "/?s={q}"
+    },
+    "shooflive": {
+      "enabled": true,
+      "domain": "shooflive.watch",
+      "referer": "https://shooflive.watch/",
+      "searchPath": "/?s={q}"
+    },
+    "qrmzi": {
+      "enabled": true,
+      "domain": "www.qrmzi.tv",
+      "referer": "https://www.qrmzi.tv/",
+      "searchPath": "/?s={q}"
+    },
+    "laroza": {
+      "enabled": true,
+      "domain": "laroza1.study",
+      "referer": "https://laroza1.study/",
+      "searchPath": "/search.php?keywords={q}"
+    },
+    "fivetv": {
+      "enabled": true,
+      "domain": "5tv.rest",
+      "referer": "https://5tv.rest/",
+      "searchPath": "/search/?q={q}"
+    },
+    "myseed": {
+      "enabled": true,
+      "domain": "m.myseed.tv",
+      "referer": "https://m.myseed.tv/",
+      "searchPath": "/?s={q}"
+    },
+    "almstba": {
+      "enabled": true,
+      "domain": "www.almstba.tv",
+      "referer": "https://www.almstba.tv/",
+      "searchPath": "/search.php?keywords={q}"
+    },
+    "qfilm": {
+      "enabled": true,
+      "domain": "movie.qfilm.tv",
+      "referer": "https://movie.qfilm.tv/",
+      "searchPath": "/search.php?keywords={q}"
+    },
+    "hotcima": {
+      "enabled": true,
+      "domain": "hotcima.com",
+      "referer": "https://hotcima.com/",
+      "searchPath": "/?s={q}"
+    },
+    "shahid4u": {
+      "enabled": true,
+      "domain": "sh4u.shop",
+      "referer": "https://sh4u.shop/",
+      "searchPath": "/search.php?keywords={q}"
+    },
+    "mycima": {
+      "enabled": true,
+      "domain": "wecima.cc",
+      "referer": "https://wecima.cc/",
+      "searchPath": "/?s={q}"
+    },
+    "movizland": {
+      "enabled": true,
+      "domain": "www.moviz.land",
+      "referer": "https://www.moviz.land/",
+      "searchPath": "/?s={q}"
+    },
+    "taxinema": {
+      "enabled": true,
+      "domain": "1xb.txcima.com",
+      "referer": "https://1xb.txcima.com/",
+      "searchPath": "/?s={q}"
+    },
+    "aflamtop": {
+      "enabled": true,
+      "domain": "aflam.top",
+      "referer": "https://aflam.top/",
+      "searchPath": "/?s={q}"
+    },
+    "faselhd": {
+      "enabled": true,
+      "domain": "www.faselhd.cc",
+      "referer": "https://www.faselhd.cc/",
+      "searchPath": "/?s={q}"
+    },
+    "zarflux": {
+      "enabled": true,
+      "domain": "www.zarflux.com",
+      "referer": "https://www.zarflux.com/",
+      "searchPath": "/?s={q}"
+    },
+    "karadov": {
+      "enabled": true,
+      "domain": "bimdav.com",
+      "referer": "https://bimdav.com/"
+    },
+    "frembed": {
+      "enabled": true,
+      "domain": "frembed.pics",
+      "referer": "https://frembed.pics/"
+    },
+    "cimacub": {
+      "enabled": true,
+      "domain": "w.cimacub.com",
+      "referer": "https://w.cimacub.com/",
+      "searchPath": "/?s={q}"
+    },
+    "arabfleex": {
+      "enabled": true,
+      "domain": "arabfleex.live",
+      "referer": "https://arabfleex.live/",
+      "searchPath": "/?s={q}"
+    },
+    "fajer": {
+      "enabled": true,
+      "domain": "fajer.show",
+      "referer": "https://fajer.show/",
+      "searchPath": "/?s={q}"
+    },
+    "egydead": {
+      "enabled": true,
+      "domain": "egydead.ca",
+      "referer": "https://egydead.ca/"
+    },
+    "flemmix": {
+      "enabled": true,
+      "domain": "flemmix.uno",
+      "referer": "https://flemmix.uno/",
+      "searchPath": "/recherche?story={q}"
+    },
+    "shahiid": {
+      "enabled": true,
+      "domain": "shahiid-anime.net",
+      "referer": "https://shahiid-anime.net/",
+      "searchPath": "/?s={q}"
+    },
+    "arabictoons": {
+      "enabled": true,
+      "domain": "www.arabic-toons.com",
+      "referer": "https://www.arabic-toons.com/",
+      "searchPath": "/search_results.php?q={q}"
+    },
+    "blkom": {
+      "enabled": true,
+      "domain": "www.blkom.com",
+      "referer": "https://www.blkom.com/",
+      "searchPath": "/search?query={q}"
+    },
+    "spacepowerfans": {
+      "enabled": true,
+      "domain": "spacepowerfans.com",
+      "referer": "https://spacepowerfans.com/",
+      "searchPath": "/?s={q}"
+    },
+    "cartoony": {
+      "enabled": true,
+      "domain": "cartoony.net",
+      "apiKey": "7annaba3l_loves_crypto_safe_key!"
+    },
+    "krmalk": {
+      "enabled": true,
+      "domain": "kermalk.cloud",
+      "referer": "https://kermalk.cloud/",
+      "searchPath": "/search.php?keywords={q}"
+    },
+    "esheeq": {
+      "enabled": true,
+      "domain": "3isk.news",
+      "referer": "https://3isk.news/",
+      "searchPath": "/wp-json/wp/v2/series?search={q}"
+    },
+    "animezid": {
+      "enabled": true,
+      "domain": "animezid.org",
+      "referer": "https://animezid.org/",
+      "searchPath": "/search.php?keywords={q}"
+    },
+    "eva": {
+      "enabled": true,
+      "domain": "eva.animerco.org",
+      "referer": "https://eva.animerco.org/",
+      "searchPath": "/?s={q}"
+    },
+    "egibest": {
+      "domain": "egybesttv.net",
+      "searchPath": "/?s={q}",
+      "notes": "WordPress postBlockCol — V1.0.24",
+      "referer": "https://egybesttv.net/"
+    },
+    "animedar": {
+      "enabled": true,
+      "domain": "web.animedar.net",
+      "referer": "https://web.animedar.net/",
+      "searchPath": "/?s={q}",
+      "notes": "WordPress themesia/animestream — مشغل مخصص CSB/divv11 — V1.0.25"
+    },
+    "brstej": {
+      "enabled": true,
+      "domain": "hd1.brstej.com",
+      "referer": "https://hd1.brstej.com/"
+    },
+    "oha": {
+      "enabled": true,
+      "domain": "www.oha.to",
+      "referer": "https://www.oha.to/"
+    },
+    "shoofmax": {
+      "enabled": true,
+      "domain": "shoofmax.com",
+      "referer": "https://shoofmax.com/"
+    },
+    "ourdrama": {
+      "domain": "www.b.ourdrama.me",
+      "enabled": true,
+      "headers": {}
+    },
+    "cima4ua": {
+      "domain": "www.cima4ua.top",
+      "enabled": true,
+      "headers": {}
+    },
+    "filmcity12": {
+      "domain": "new.filmcity12.com",
+      "enabled": true,
+      "headers": {}
+    },
+    "sweetfox": {
+      "enabled": true,
+      "domain": "sweetfox.st",
+      "referer": "https://sweetfox.st/",
+      "domain2": "player.vidqueen.st"
+    },
+    "myfluneo": {
+      "enabled": true,
+      "domain": "myfluneo.eu",
+      "referer": "https://myfluneo.eu/"
+    },
+    "streamingintegrale": {
+      "enabled": true,
+      "domain": "streaming-integrale.com",
+      "referer": "https://streaming-integrale.com/"
+    },
+    "frenchanime": {
+      "enabled": true,
+      "domain": "french-anime.com",
+      "referer": "https://french-anime.com/"
+    },
+    "dulourd": {
+      "enabled": true,
+      "domain": "www.dulourd.cash",
+      "referer": "https://www.dulourd.cash/"
+    },
+    "fosta": {
+      "enabled": true,
+      "domain": "ffosta-tv.lol",
+      "referer": "https://ffosta-tv.lol/"
+    },
+    "kanasa": {
+      "enabled": true,
+      "domain": "kanasastream.online",
+      "referer": "https://kanasastream.online/"
+    },
+    "jetanimerco": {
+      "enabled": true,
+      "domain": "jet.animerco.org",
+      "referer": "https://jet.animerco.org/"
+    },
+    "egydeadtv": {
+      "enabled": true,
+      "domain": "tv11.egydead.live",
+      "referer": "https://tv11.egydead.live/"
+    },
+    "yts": {
+      "enabled": true,
+      "domain": "en.yts.lu",
+      "referer": "https://en.yts.lu/"
+    },
+    "donkey": {
+      "enabled": true,
+      "domain": "donkey.to",
+      "referer": "https://donkey.to/"
+    },
+    "witanime2": {
+      "enabled": true,
+      "domain": "witanime.site",
+      "referer": "https://witanime.site/",
+      "searchPath": "/search?q={q}"
+    },
+    "anime3rb": {
+      "enabled": true,
+      "domain": "anime3rb.com",
+      "referer": "https://anime3rb.com/",
+      "searchPath": "/search?q={q}"
+    },
+    "youtube": {
+      "enabled": true,
+      "domain": "www.youtube.com",
+      "referer": "https://www.youtube.com/",
+      "searchPath": "/results?search_query={q}"
+    },
+    "viu": {
+      "enabled": true,
+      "domain": "www.viu.com",
+      "referer": "https://www.viu.com/ott/dz/ar/",
+      "notes": "بوابة API api-gateway-global.viu.com — V1.0.131"
+    }
+  }
+}
