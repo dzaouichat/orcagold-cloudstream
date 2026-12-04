@@ -38,15 +38,20 @@ object Log {
 }
 
 /**
- * شريط رقيق لملف القواعد rules.json المدمج — بدل assets أندرويد نقرأه
- * من موارد java (resources) داخل نفس الجرة.
+ * شريط رقيق للموارد المدمجة (rules.json + جذور SSL) — تُضمَّن كثوابت
+ * نصية في BundledData لأن ملف cs3 لا يحزم موارد java، مع سقوط احتياطي
+ * إلى classpath إن وُجد المورد هناك.
  */
 object BundledAssets {
-    fun stream(path: String): java.io.InputStream? =
-        runCatching {
+    /** ★ الموارد المدمجة كثوابت (ملف cs3 لا يحزم java resources) */
+    fun stream(path: String): java.io.InputStream? = when (path) {
+        "rules.json" -> BundledData.RULES_JSON.byteInputStream(Charsets.UTF_8)
+        "extra_roots.pem" -> BundledData.EXTRA_ROOTS_PEM.byteInputStream(Charsets.UTF_8)
+        else -> runCatching {
             BundledAssets::class.java.classLoader
                 ?.getResourceAsStream(path)
         }.getOrNull()
+    }
 
     fun readText(path: String): String? =
         stream(path)?.bufferedReader()?.use { it.readText() }
