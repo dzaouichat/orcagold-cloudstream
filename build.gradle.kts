@@ -59,6 +59,17 @@ subprojects {
         return@subprojects
     }
 
+    // ★★★ فرض رقم الإصدار 4 على كل الإضافات — أعلى من كل نسخة قديمة
+    // مثبتة لدى المستخدمين (كانت 1 أو 2) حتى يعرض التطبيق زر "تحديث"
+    // ويستبدل ملفات cs3 المعطوبة القديمة بالنسخة المُصلَحة. مكوّن
+    // كلاودستريم يقرأ الإصدار بشكل مؤجل (project.provider) أي وقت
+    // تنفيذ المهمة، لذا يسري هذا التجاوز على manifest.json داخل كل
+    // ملف cs3 وعلى plugins.json معاً.
+    // عند تعديل مصادر الإضافات مستقبلاً: ارفع هذا الرقم بمقدار 1.
+    afterEvaluate {
+        version = 4
+    }
+
     apply(plugin = "com.android.library")
     apply(plugin = "kotlin-android")
     apply(plugin = "org.jetbrains.kotlin.plugin.serialization")
