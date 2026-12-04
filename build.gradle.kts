@@ -53,8 +53,8 @@ fun Project.android(
     .configuration()
 
 subprojects {
-    // ★ نواة OrcaCore ليست مشروع Gradle — دليل مصادر مشترك تُضمَّن
-    //   مصادره في كل إضافة عبر java.srcDir أدناه (انظر الإصلاح أسفل)
+    // ★ نواة OrcaCore مكتبة قائمة بذاتها — ليست إضافة ولا تُبنى هنا
+    // (مصادرها تُضمَّن في كل إضافة عبر java.srcDir أدناه)
     if (name == "OrcaCore") {
         return@subprojects
     }
