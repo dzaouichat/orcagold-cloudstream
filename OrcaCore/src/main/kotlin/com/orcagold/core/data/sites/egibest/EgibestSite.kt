@@ -11,7 +11,6 @@ import com.orcagold.core.data.VideoSource
 import com.orcagold.core.data.sites.EmbedResolver
 import com.orcagold.core.data.sites.SiteModule
 import com.orcagold.core.net.Http
-import com.orcagold.core.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.jsoup.Jsoup
