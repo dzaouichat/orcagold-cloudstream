@@ -1,9 +1,9 @@
 [
     {
-        "fileHash": "sha256-859eb8a3d7c100c38b8adb2ff4fccf2e5a8973c3e3c8c19aea34f744b4b88038",
+        "fileHash": "sha256-f65618890ab2ac57755c5d95e2197ec9f7bf8ca8526046f609ada0ee0c32d09c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111093,
+        "fileSize": 1111094,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -14,17 +14,17 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "aflamtop",
         "description": "\u0645\u0635\u062f\u0631 \u0623\u0641\u0644\u0627\u0645 \u062a\u0648\u0628 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/aflamtop.cs3",
         "name": "aflamtop"
     },
     {
-        "fileHash": "sha256-8f0316869df70ff6955f81b480704b5278311f86dec24438833727facecec2b2",
+        "fileHash": "sha256-75f3e3187aad802fc23e5902ff698a777869d2c9af76d7b8f5cdc75a0efcf28e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111039,
+        "fileSize": 1111040,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -35,17 +35,17 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "akwam",
         "description": "\u0645\u0635\u062f\u0631 \u0623\u0643\u0648\u0627\u0645 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/akwam.cs3",
         "name": "akwam"
     },
     {
-        "fileHash": "sha256-cbb2724fe981b50491fb3e3542cf29f99274b45a467d766e889e5f5b4f7ecd5a",
+        "fileHash": "sha256-f2658e79f9da1ab7744cc173f4587b02052a5c3a722bae8bebdb600f10c4cf25",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111127,
+        "fileSize": 1111128,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -56,35 +56,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "alarabyplus",
         "description": "\u0645\u0635\u062f\u0631 ? \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/alarabyplus.cs3",
         "name": "alarabyplus"
     },
     {
-        "fileHash": "sha256-bc338972661fb80b7aa8c19157b2a6ec383247d1b38a8ef525470f336edc0bde",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111013,
-        "status": 1,
-        "language": "ar",
-        "authors": [
-            "OrcaGold"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime"
-        ],
-        "version": 1,
-        "internalName": "almstba",
-        "description": "\u0645\u0635\u062f\u0631 \u0627\u0644\u0645\u0635\u0637\u0628\u0629 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
-        "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/almstba.cs3",
-        "name": "almstba"
-    },
-    {
-        "fileHash": "sha256-8d382759a8352bb10b61d50a022d7be307b0d611d9f6bed6b70892e7e9b404a1",
+        "fileHash": "sha256-a30d43ef2868e0db12aa586fe871c5bcd9fad4baff802552429c7039c47f4869",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111014,
@@ -98,14 +77,35 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
+        "internalName": "almstba",
+        "description": "\u0645\u0635\u062f\u0631 \u0627\u0644\u0645\u0635\u0637\u0628\u0629 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
+        "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/almstba.cs3",
+        "name": "almstba"
+    },
+    {
+        "fileHash": "sha256-1c88dd245e9c6af63c4733081b5aa80b77710b1b4d7d0f45a7706eb0f1526cf5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
+        "fileSize": 1111014,
+        "status": 1,
+        "language": "ar",
+        "authors": [
+            "OrcaGold"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 4,
         "internalName": "alooytv",
         "description": "\u0645\u0635\u062f\u0631 \u0623\u0644\u0648\u064a \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/alooytv.cs3",
         "name": "alooytv"
     },
     {
-        "fileHash": "sha256-342a51cca237ab5a2b73e60013e86250f030fccffabd1f3a360364666d587c60",
+        "fileHash": "sha256-ee0d1c99fe5ab723a1265519c1419f327091193b3844edb3e8b0a87c1dad8b98",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111051,
@@ -119,14 +119,14 @@
             "AnimeMovie",
             "Movie"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "anime3rb",
         "description": "\u0645\u0635\u062f\u0631 \u0623\u0646\u0645\u064a \u062b\u0631\u064a \u0623\u0631 \u0628\u064a \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/anime3rb.cs3",
         "name": "anime3rb"
     },
     {
-        "fileHash": "sha256-9d69e0b989129a34e67ff377563d1f0e87356c237d19bac9c0a2d67c6d890378",
+        "fileHash": "sha256-98e31ba3a0e5cfc61a64fa56162c0fb527417b76311da15473671baa4df7b6ce",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111038,
@@ -140,14 +140,14 @@
             "AnimeMovie",
             "Movie"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "animedar",
         "description": "\u0645\u0635\u062f\u0631 \u0627\u0646\u0645\u064a \u062f\u0627\u0631 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/animedar.cs3",
         "name": "animedar"
     },
     {
-        "fileHash": "sha256-b9dd6150e164e18ee8ee8fb1e01803151a13fa69215a3ced052b17220486aa58",
+        "fileHash": "sha256-372d8b800c28d7dcca6341e9f1f0f4acf92511028f8ef420c91ca7009a95a57d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111066,
@@ -161,14 +161,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "arabfleex",
         "description": "\u0645\u0635\u062f\u0631 \u0639\u0631\u0628 \u0641\u0644\u064a\u0643\u0633 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/arabfleex.cs3",
         "name": "arabfleex"
     },
     {
-        "fileHash": "sha256-670ed153bb1e0eebeb0b865b48ebb354916fe7184a9ec80dce7fd63a4652d5c8",
+        "fileHash": "sha256-d1ff7a86a5912ab0c8c45a1ef193a6f9b80ff4f9bbc0d829e973da8c7f8ad7c2",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111107,
@@ -182,14 +182,14 @@
             "AnimeMovie",
             "Movie"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "arabictoons",
         "description": "\u0645\u0635\u062f\u0631 \u0643\u0631\u062a\u0648\u0646 \u0627\u0644\u0639\u0631\u0628 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/arabictoons.cs3",
         "name": "arabictoons"
     },
     {
-        "fileHash": "sha256-7af33eee8474a7dcbc10a4201853e5a2b8f0f9474a0ed097cb7556e79c9a2060",
+        "fileHash": "sha256-fd63faaa9f4e5bf31000e87ba032d63e8932b62dfb5d69b404e459ac1569795c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111029,
@@ -203,14 +203,14 @@
             "AnimeMovie",
             "Movie"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "blkom",
         "description": "\u0645\u0635\u062f\u0631 \u0628\u0644\u0643\u0648\u0645 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/blkom.cs3",
         "name": "blkom"
     },
     {
-        "fileHash": "sha256-84da81a52c79e6d199799b0cf899ae7a0780da9f9e4d18f3df1c8843ffd8d401",
+        "fileHash": "sha256-fad24129249acfc7ed9192eb78dd26c175b4ec79f17ea98fae7a60616133dc8e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111041,
@@ -224,14 +224,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "brstej",
         "description": "\u0645\u0635\u062f\u0631 \u0628\u0631\u0633\u062a\u064a\u062c \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/brstej.cs3",
         "name": "brstej"
     },
     {
-        "fileHash": "sha256-6a1a6ec579e6836b6c420edecd57af824f8416f4f8e01a432f7ffc0bff8f16bc",
+        "fileHash": "sha256-2c867d82843e721f6d7f802533b11026368ea66d3d1b27f55c7dd052f34ba539",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111027,
@@ -245,14 +245,14 @@
             "AnimeMovie",
             "Movie"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "carateen",
         "description": "\u0645\u0635\u062f\u0631 \u0643\u0631\u0627\u062a\u064a\u0646 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/carateen.cs3",
         "name": "carateen"
     },
     {
-        "fileHash": "sha256-27aebb4d9d5a9b9bd9fb53614d2613494eec2828c2ef9b69f733a4c675742748",
+        "fileHash": "sha256-b526c4258d97fc8b816291a1e6957ee11dde1098b11f384d67447058e6bbeddf",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111044,
@@ -266,17 +266,17 @@
             "AnimeMovie",
             "Movie"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "cartoony",
         "description": "\u0645\u0635\u062f\u0631 \u0643\u0631\u062a\u0648\u0646\u064a \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/cartoony.cs3",
         "name": "cartoony"
     },
     {
-        "fileHash": "sha256-3c73d87cae79c6efa9f817a80c0522f23db0690f3bcc22566482b7fa30420b1a",
+        "fileHash": "sha256-3e016aad3e3393074932027f3adaac60edb4081a776cafbc0ec3f1d0e2b3faf3",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111043,
+        "fileSize": 1111042,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -287,14 +287,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "cima4ua",
         "description": "\u0645\u0635\u062f\u0631 \u0633\u064a\u0645\u0627 \u0641\u0648\u0631 \u064a\u0648 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/cima4ua.cs3",
         "name": "cima4ua"
     },
     {
-        "fileHash": "sha256-d82516a287083e4f03d8ca0a05b0445e65ad3d9c42e498ea19d60a66c8692296",
+        "fileHash": "sha256-fdc6702f7977bfda1c4a077b8e442c2950ccb9c6d90632108115e4ada4766bc5",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111137,
@@ -308,14 +308,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "cimaalarab",
         "description": "\u0645\u0635\u062f\u0631 \u0633\u064a\u0645\u0627 \u0627\u0644\u0639\u0631\u0628 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/cimaalarab.cs3",
         "name": "cimaalarab"
     },
     {
-        "fileHash": "sha256-a8ba0ade9a25dbafcfb1c0b9b929bffbe01fd99a6c6085f68639febfd29b6657",
+        "fileHash": "sha256-9b119ad9595b82ddb9e1633367508af562703c55553fa46e2afd9665fd433586",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111090,
@@ -329,14 +329,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "cimacub",
         "description": "\u0645\u0635\u062f\u0631 \u0633\u064a\u0645\u0627 \u0643\u0648\u0628 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/cimacub.cs3",
         "name": "cimacub"
     },
     {
-        "fileHash": "sha256-220b0185bbd87d3e10c3e989366695310fd2c34b3125554cc84d26f0c595aebc",
+        "fileHash": "sha256-4c10f80e93230e93781e4855a0ccd8b97588c49b459e4f0bf7ac4f63e7e158df",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111125,
@@ -350,14 +350,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "dawwirli",
         "description": "\u0645\u0635\u062f\u0631 \u062f\u0648\u0631\u0644\u064a \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/dawwirli.cs3",
         "name": "dawwirli"
     },
     {
-        "fileHash": "sha256-7a549c47871908634cf04c0d19b17030f053774e3b03e2c201a7072fafff6e02",
+        "fileHash": "sha256-d214bcabd7c4109e47c1e0ae4f1ba7ea679bac56a09791a3d449b1e28df38231",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111048,
@@ -371,14 +371,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "donkey",
         "description": "\u0645\u0635\u062f\u0631 Donkey \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/donkey.cs3",
         "name": "donkey"
     },
     {
-        "fileHash": "sha256-cee60540eb55696884a077c6f05d04a5795632f981cb29ddaf1ea5cf2bd87b37",
+        "fileHash": "sha256-eee3875f0340214b0b08f45425891ad8a5cf5d0ed38ed2b4319ea9247b3c91eb",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111049,
@@ -392,17 +392,17 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "dulourd",
         "description": "\u0645\u0635\u062f\u0631 \u062f\u0648 \u0644\u0648\u0631\u062f \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/dulourd.cs3",
         "name": "dulourd"
     },
     {
-        "fileHash": "sha256-6f5ca6f0599e977ee545c1eacf8fa4be7a34181a8106f88e5bac370e755eca53",
+        "fileHash": "sha256-70a976a2c42e516b6b59109446e8fc888774ed922cf4602496e9304214855820",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111090,
+        "fileSize": 1111091,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -413,17 +413,17 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "egibest",
         "description": "\u0645\u0635\u062f\u0631 \u062c\u064a\u062c\u064a \u0628\u0633\u062a \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/egibest.cs3",
         "name": "egibest"
     },
     {
-        "fileHash": "sha256-bf40e8c904e8ccf6faf970b69c3d5ec694030cda1391f20247981679b55e0cc7",
+        "fileHash": "sha256-ddb5d2d10b630e314bc67d117ac1e374e53343cda3905a0e890cca03a4340684",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111126,
+        "fileSize": 1111127,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -434,14 +434,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "egydeadtv",
         "description": "\u0645\u0635\u062f\u0631 \u0627\u064a\u062c\u064a \u062f\u064a\u062f Tv11 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/egydeadtv.cs3",
         "name": "egydeadtv"
     },
     {
-        "fileHash": "sha256-91e73080b224b95012427587b5f3b4f9c117e6ce8cef308f4cdcdf10860712ff",
+        "fileHash": "sha256-e41e13a193ec3850e41f92d07568981c65787be528326f42320a2213199aed4e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111048,
@@ -455,14 +455,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "esheeq",
         "description": "\u0645\u0635\u062f\u0631 \u0625\u0634\u064a\u0642 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/esheeq.cs3",
         "name": "esheeq"
     },
     {
-        "fileHash": "sha256-f2f499e591adc40de9cbea4780d30bd3cf17f8379bbb9e92ad9cd338b5cc3c5d",
+        "fileHash": "sha256-27957e8d9b6292f1478054531368047af8a51fd0f40d706c31f126000e2aeb62",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111048,
@@ -476,14 +476,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "fajer",
         "description": "\u0645\u0635\u062f\u0631 \u0641\u062c\u0631 \u0634\u0648 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/fajer.cs3",
         "name": "fajer"
     },
     {
-        "fileHash": "sha256-845c752fa0703728d19857448725b838f5c4f77aafcdfd3f77bf8113eb0f24cc",
+        "fileHash": "sha256-8d970d2f513b88b15a1b1017a4922e19d10deae3ea9128c5e0e7521b9ac1bcfc",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111006,
@@ -497,17 +497,17 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "faselhd",
         "description": "\u0645\u0635\u062f\u0631 \u0641\u0627\u0635\u0644 \u0647\u0627\u064a\u062f\u064a \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/faselhd.cs3",
         "name": "faselhd"
     },
     {
-        "fileHash": "sha256-c22873055870057e8e095b089c8a5572d442ee04536b1463c487ee6b54d2e71a",
+        "fileHash": "sha256-a922918f10d8f8b55eecf4a4d0c0d574aa14b51bba4b316b9d09db0a1e5d05f8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111073,
+        "fileSize": 1111074,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -518,17 +518,17 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "filmcity12",
         "description": "\u0645\u0635\u062f\u0631 \u0645\u062f\u064a\u0646\u0629 \u0627\u0644\u0623\u0641\u0644\u0627\u0645 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/filmcity12.cs3",
         "name": "filmcity12"
     },
     {
-        "fileHash": "sha256-c9b7282beed83759fe75e6f644b2b7cc5d14968be97b2343b8049eaae2166361",
+        "fileHash": "sha256-153e2a925f0c9872c97901195ece27159cdcf2823a1e729668d5ee9740f55c5e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111110,
+        "fileSize": 1111111,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -539,14 +539,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "fivetv",
         "description": "\u0645\u0635\u062f\u0631 \u0641\u0627\u064a\u0641 \u062a\u064a \u0641\u064a \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/fivetv.cs3",
         "name": "fivetv"
     },
     {
-        "fileHash": "sha256-c1c62a8039262105a810f1279a4ca33ad754ae7618e9ed1615adeacea16eea88",
+        "fileHash": "sha256-b9256f79106d1cb012705472d8e23b5a3fe9bca910172f9c756a771b11ac19ed",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111050,
@@ -559,17 +559,17 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "flemmix",
         "description": "\u0645\u0635\u062f\u0631 \u0641\u0644\u064a\u0645\u064a\u0643\u0633 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/flemmix.cs3",
         "name": "flemmix"
     },
     {
-        "fileHash": "sha256-663fca2798733e7904c21b4fbafd2ac5ac0ab440520e61566ff9fe3031bf127e",
+        "fileHash": "sha256-ee7cb6699063a755599485b1dae5475e20c4b45ce96fc6781039c32fdb3ae320",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111076,
+        "fileSize": 1111077,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -580,17 +580,17 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "fosta",
         "description": "\u0645\u0635\u062f\u0631 \u0641\u0648\u0633\u062a\u0627 TV \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/fosta.cs3",
         "name": "fosta"
     },
     {
-        "fileHash": "sha256-c88886e17adc81d27249456ad22b8be50b1026614e82bcae1ff882e1c1f7bf69",
+        "fileHash": "sha256-95d528755552f588ab82171f2edf8979ec18ccdfd90cc1ca7fb7904c6c900b0e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111033,
+        "fileSize": 1111034,
         "status": 1,
         "language": "fr",
         "authors": [
@@ -600,14 +600,14 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "frembed",
         "description": "\u0645\u0635\u062f\u0631 \u0641\u0631\u064a\u0645\u0628\u064a\u062f \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/frembed.cs3",
         "name": "frembed"
     },
     {
-        "fileHash": "sha256-f9eeef04f5d393be137d72533459a2cd44f68e51b2560db79f8b31f306a6ffe4",
+        "fileHash": "sha256-c3bef4551a836c6841d822303a58d156e8bc3b54b6e3b93c8c43c7d7c088c9a7",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111171,
@@ -621,14 +621,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "frenchanime",
         "description": "\u0645\u0635\u062f\u0631 \u0623\u0646\u0645\u064a \u0641\u0631\u0646\u0633\u064a \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/frenchanime.cs3",
         "name": "frenchanime"
     },
     {
-        "fileHash": "sha256-269538dac54234150f0fb3c2804fe590305dcbe50bc28315f26303b1585b295c",
+        "fileHash": "sha256-51b4a1a82d743e1fd6f29cac0c60aa4cf4de46af44c8870dd6b1d900e0e7f62c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111132,
@@ -641,14 +641,14 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "frenchstream",
         "description": "\u0645\u0635\u062f\u0631 \u0641\u0631\u0646\u0634 \u0633\u062a\u0631\u064a\u0645 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/frenchstream.cs3",
         "name": "frenchstream"
     },
     {
-        "fileHash": "sha256-4a2dede8537c2285dd691f007584642181f6c0c3b6cb8553a2895f719a41f489",
+        "fileHash": "sha256-06851b6f0975f1423df46d283012277e0445e748040f9029907f6ed4b651f1b3",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111068,
@@ -662,14 +662,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "hotcima",
         "description": "\u0645\u0635\u062f\u0631 \u0647\u0648\u062a \u0633\u064a\u0645\u0627 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/hotcima.cs3",
         "name": "hotcima"
     },
     {
-        "fileHash": "sha256-a33b6a28aa03eec791a4b26809dff283b6c77ba1b42fcb5ecee3da042e708009",
+        "fileHash": "sha256-c840493d6679fd8dfbb7f09674bb110d9deb0b195712e0977ffc19c6d92e96b5",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111129,
@@ -683,14 +683,14 @@
             "AnimeMovie",
             "Movie"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "jetanimerco",
         "description": "\u0645\u0635\u062f\u0631 \u062c\u064a\u062a \u0623\u0646\u064a\u0645\u0631\u06a9\u0648 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/jetanimerco.cs3",
         "name": "jetanimerco"
     },
     {
-        "fileHash": "sha256-0e92cf9701cc7decbae27dab4bc253c5a725d7610e56bec7ded347fa24cb4d8f",
+        "fileHash": "sha256-26663a33bbe80ae268c62023efec888d72d037366759916d49fcfae2dbd1e514",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111096,
@@ -704,14 +704,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "kanasa",
         "description": "\u0645\u0635\u062f\u0631 \u0643\u0646\u0627\u0633\u0629 \u0633\u062a\u0631\u064a\u0645 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/kanasa.cs3",
         "name": "kanasa"
     },
     {
-        "fileHash": "sha256-77ff86657f706efff1a167bdc5c73ab5ef51a3624cb1a47d2d406b4f58cca702",
+        "fileHash": "sha256-73daf4cbb62fac619b80d6a58bf43ce71f387abbcd9a009b06f4f2c4a84a8485",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111049,
@@ -724,14 +724,14 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "karadov",
         "description": "\u0645\u0635\u062f\u0631 \u0643\u0627\u0631\u0627\u062f\u0648\u0641 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/karadov.cs3",
         "name": "karadov"
     },
     {
-        "fileHash": "sha256-e0920aa6d1f851937f521ecf0d51f8bd91dbdcbb18c7e175071c763cb6d3e299",
+        "fileHash": "sha256-21b519ea1ea0792d387292fc093e7328e007c2e5792fdb850d6ae1d5361b6d44",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111064,
@@ -745,14 +745,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "krmalk",
         "description": "\u0645\u0635\u062f\u0631 \u0643\u0631\u0645 \u0627\u0644\u0643 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/krmalk.cs3",
         "name": "krmalk"
     },
     {
-        "fileHash": "sha256-6fd177fd14d956f6047f4bba15ae101839cd24e6be4882d13d7a66a559fc151d",
+        "fileHash": "sha256-615c5835573b57c7d0ff14555366b7ff3cb9595586e97b2f5d8cae1a9a713738",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111087,
@@ -766,14 +766,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "laroza",
         "description": "\u0645\u0635\u062f\u0631 \u0644\u0627\u0631\u0648\u0632\u0627 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/laroza.cs3",
         "name": "laroza"
     },
     {
-        "fileHash": "sha256-fbf31d4a654152683ce2060fee6b117972a7670b4fae240c5a18cb10a59841d8",
+        "fileHash": "sha256-533b85b99bcb2bda720ffd74b498190011bdd26b2f9061e5abda67a0be99f0a9",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111061,
@@ -787,14 +787,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "lodynet",
         "description": "\u0645\u0635\u062f\u0631 \u0644\u0648\u062f\u064a \u0646\u062a \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/lodynet.cs3",
         "name": "lodynet"
     },
     {
-        "fileHash": "sha256-2e4da5f1ef3a2663981d9d392b70b7a460261505c810aec631f4fda7e15aa44e",
+        "fileHash": "sha256-5571ff7aa23213f662476906fa926480b68154aa3e1fd17a5b44cc3aff31d7a8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111166,
@@ -808,17 +808,17 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "movizland",
         "description": "\u0645\u0635\u062f\u0631 \u0645\u0648\u064a\u0632\u0644\u0627\u0646\u062f \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/movizland.cs3",
         "name": "movizland"
     },
     {
-        "fileHash": "sha256-553d61c1c8d187939b303e075f53f6601cb434f1c30ba7e0bfe960a7ac731ef0",
+        "fileHash": "sha256-144e8b37591526f39ae5bccb6a1d38c67dad9367f66da067b5e557db0fdba867",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111117,
+        "fileSize": 1111118,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -829,17 +829,17 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "mycima",
         "description": "\u0645\u0635\u062f\u0631 \u0648\u064a \u0633\u064a\u0645\u0627 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/mycima.cs3",
         "name": "mycima"
     },
     {
-        "fileHash": "sha256-9d8769b3ba45354ac8288075aec8eb1c07ca945fbc3e35d5ebf226971b87aa30",
+        "fileHash": "sha256-7233d547c617feba184adb389b1aa221dfb379f700e66b47c16d939fcaf63aa5",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111151,
+        "fileSize": 1111152,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -850,14 +850,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "myfluneo",
         "description": "\u0645\u0635\u062f\u0631 \u0645\u0627\u064a \u0641\u0644\u0648\u0646\u064a\u0648 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/myfluneo.cs3",
         "name": "myfluneo"
     },
     {
-        "fileHash": "sha256-15dd2b80f328fa10ae537593e5fd97d64b0853575fbf0f78d96ff141ad437101",
+        "fileHash": "sha256-356ac83ea763a6ca82649c8c6ea21bfecc7792859ef76618735a09d16fc9016c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111099,
@@ -871,14 +871,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "myseed",
         "description": "\u0645\u0635\u062f\u0631 \u0645\u0627\u064a \u0633\u064a\u062f \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/myseed.cs3",
         "name": "myseed"
     },
     {
-        "fileHash": "sha256-66e0fe80e57834477daca5ac1e166b9891119f3fb93e6b43cd185acdc5c841f6",
+        "fileHash": "sha256-7ac3eddde86c277193c36f9a7037ab602df4a3ccaf7c278e2674eab9aabe7199",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111120,
@@ -891,14 +891,14 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "oha",
         "description": "\u0645\u0635\u062f\u0631 OHA.TO \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/oha.cs3",
         "name": "oha"
     },
     {
-        "fileHash": "sha256-90a28899fd65966dc30b8b8631838af14cf54adfb8e6362449f3a160023a6404",
+        "fileHash": "sha256-8b3bad372eb02d5b0377a4ab464d86ed356209ace56f66854286f21be5a0c3c0",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111110,
@@ -912,14 +912,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "ourdrama",
         "description": "\u0645\u0635\u062f\u0631 \u0627\u0648\u0631 \u062f\u0631\u0627\u0645\u0627 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/ourdrama.cs3",
         "name": "ourdrama"
     },
     {
-        "fileHash": "sha256-6fc1f7640072e4e39e354a3ac950df6d457fbe992979f3f496a7506697ab7bb1",
+        "fileHash": "sha256-3094e1eaf2ba1047f5f767309777900a98af05d87bce6342ef117593d65e1061",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111038,
@@ -933,17 +933,17 @@
             "AnimeMovie",
             "Movie"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "phoenix",
         "description": "\u0645\u0635\u062f\u0631 \u0641\u064a\u0646\u0643\u0633 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/phoenix.cs3",
         "name": "phoenix"
     },
     {
-        "fileHash": "sha256-8c2b189c88604274b46597e4a6d41bef5be29941fea94ccb129e0675bcdb9149",
+        "fileHash": "sha256-a8182d069e44e89acd40ac94d63fc82c3fbdee17938c8af3ad0753b30fc13cfe",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111130,
+        "fileSize": 1111131,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -954,17 +954,17 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "qfilm",
         "description": "\u0645\u0635\u062f\u0631 \u0643\u064a\u0648 \u0641\u064a\u0644\u0645 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/qfilm.cs3",
         "name": "qfilm"
     },
     {
-        "fileHash": "sha256-180185c7cb77718cc63e095ff8fc805938d54c1acea37af3799008b89abbe8bb",
+        "fileHash": "sha256-5e563fbfb4adbcb4d93a05cbb5cbe33f8990cf5cc3cca3e3c22c8065ee1c85aa",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111139,
+        "fileSize": 1111140,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -975,17 +975,17 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "qrmzi",
         "description": "\u0645\u0635\u062f\u0631 \u0642\u0631\u0645\u0632\u064a \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/qrmzi.cs3",
         "name": "qrmzi"
     },
     {
-        "fileHash": "sha256-5b041ff48c58a9653a7fbd94190768463bc92d8b1cd5621c07f85f913b30d89b",
+        "fileHash": "sha256-61a236768085933209c1931dbf787141081aec7a1e7be7e421a8db55a4ded754",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111105,
+        "fileSize": 1111104,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -996,14 +996,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "shahid4u",
         "description": "\u0645\u0635\u062f\u0631 \u0634\u0627\u0647\u062f \u0641\u0648\u0631 \u064a\u0648 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/shahid4u.cs3",
         "name": "shahid4u"
     },
     {
-        "fileHash": "sha256-75b2c1c9be824babd86c776480ea0f23ff0b41371c41131caf45a076d54b37c9",
+        "fileHash": "sha256-62fc36c31b89e253508ae750c7c695bdb96b15c04eb885cfdb272e7a39035ad4",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111096,
@@ -1017,14 +1017,14 @@
             "AnimeMovie",
             "Movie"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "shahiid",
         "description": "\u0645\u0635\u062f\u0631 \u0634\u0627\u0647\u062f \u0623\u0646\u0645\u064a \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/shahiid.cs3",
         "name": "shahiid"
     },
     {
-        "fileHash": "sha256-ed584b1a4cce4c68e0dd44d3897d59f4fb44568007e11ae4ac7f09cd498c0e3b",
+        "fileHash": "sha256-c328116c3edf69f99f158d205533c5f77eba0c55da445f0035a4f1ffd31108cf",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111138,
@@ -1038,14 +1038,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "shooflive",
         "description": "\u0645\u0635\u062f\u0631 \u0634\u0648\u0641 \u0644\u0627\u064a\u0641 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/shooflive.cs3",
         "name": "shooflive"
     },
     {
-        "fileHash": "sha256-14b2fb3f7062aa5fb0a8e4d0b6dd061bfdc98740c4428fd71a4d1fe4cdc319f0",
+        "fileHash": "sha256-f6c10cf8a2b2514fe7076550ea54b0f7ce491ded1502b38ecb5195d01b736b29",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111089,
@@ -1059,14 +1059,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "shoofmax",
         "description": "\u0645\u0635\u062f\u0631 \u0634\u0648\u0641 \u0645\u0627\u0643\u0633 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/shoofmax.cs3",
         "name": "shoofmax"
     },
     {
-        "fileHash": "sha256-7cce9408aac1a37124da249783de6571ff7358c74dbecfd86a4b4ad713919286",
+        "fileHash": "sha256-5fca1211df183752daafd823b603077394edf328575c605fabcb07b01c3e2d0b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111119,
@@ -1080,14 +1080,14 @@
             "AnimeMovie",
             "Movie"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "spacepowerfans",
         "description": "\u0645\u0635\u062f\u0631 \u0633\u0628\u064a\u0633 \u0628\u0627\u0648\u0631 \u0641\u0627\u0646 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/spacepowerfans.cs3",
         "name": "spacepowerfans"
     },
     {
-        "fileHash": "sha256-c8c787bdf82784fffa5be65e9d01ddd040553bb269f405a5f8a8cddfd855eb45",
+        "fileHash": "sha256-b92285465bd7ce74f000d72d50a54011408bc73babca93fa94d68cc0b30bc5be",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111240,
@@ -1101,14 +1101,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "streamingintegrale",
         "description": "\u0645\u0635\u062f\u0631 \u0633\u062a\u0631\u064a\u0645\u064a\u0646\u063a \u0625\u0646\u062a\u063a\u0631\u0627\u0644 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/streamingintegrale.cs3",
         "name": "streamingintegrale"
     },
     {
-        "fileHash": "sha256-3b0231cbf83134d793d01c45feba0a874e04d81d47ad2fbc0c5873456c11b914",
+        "fileHash": "sha256-184b114fad56e01a392702344caa004850731ae66311dd213ef25daac4f01479",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111107,
@@ -1122,14 +1122,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "sweetfox",
         "description": "\u0645\u0635\u062f\u0631 SweetFox \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/sweetfox.cs3",
         "name": "sweetfox"
     },
     {
-        "fileHash": "sha256-f4cff5f8eecec555b06123efc9f41053c60ea14704832a39bb57a9aaf7c180a5",
+        "fileHash": "sha256-245325ce20d3b391cbb5e4144f9e44df2483978aa5845ddd9ad1ce22d0bb0090",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111202,
@@ -1143,14 +1143,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "taxinema",
         "description": "\u0645\u0635\u062f\u0631 \u062a\u0627\u0643\u0633\u064a \u0627\u0644\u0633\u064a\u0645\u0627 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/taxinema.cs3",
         "name": "taxinema"
     },
     {
-        "fileHash": "sha256-f0b19ce7ea061d6a12e27023dd90cf49c00982bde8d31eb51e64625aa2036462",
+        "fileHash": "sha256-93c61127f44012ce5e2ae879cccbadc5b7feec2253fa6f58d2a45f21d1ee919b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111124,
@@ -1164,14 +1164,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "topcinema",
         "description": "\u0645\u0635\u062f\u0631 \u062a\u0648\u0628 \u0633\u064a\u0645\u0627 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/topcinema.cs3",
         "name": "topcinema"
     },
     {
-        "fileHash": "sha256-9a4fb4db94acdcbb923ea755052b76da62b8cce7ce0beff8429663d083a17493",
+        "fileHash": "sha256-c49a4fa3a924c4020de5c4525c7452922f73d3533cfb41d1c636cfc011d1305a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111103,
@@ -1185,14 +1185,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "tuktuk",
         "description": "\u0645\u0635\u062f\u0631 \u062a\u0648\u0643 \u062a\u0648\u0643 \u0633\u064a\u0646\u0645\u0627 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/tuktuk.cs3",
         "name": "tuktuk"
     },
     {
-        "fileHash": "sha256-d36610794c2a778a9553f6ec8e7085f53f87ee10064b959afa1f2c2784c49b5c",
+        "fileHash": "sha256-e0b810ae8fd81ce0bb203de2c206e3c5093782e6048050007c1d6e912a22435e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111079,
@@ -1206,14 +1206,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "vidiplay",
         "description": "\u0645\u0635\u062f\u0631 \u0641\u064a\u062f\u064a \u0628\u0644\u0627\u064a \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/vidiplay.cs3",
         "name": "vidiplay"
     },
     {
-        "fileHash": "sha256-cdb4bcf55e72da1ada8229798311652cf7e366065e0de4af3c55695281453ea3",
+        "fileHash": "sha256-6f36fce143566a150d4fdcaa16539fac8170072021d3e250ae9be725e3ee4c28",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111050,
@@ -1227,14 +1227,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "viu",
         "description": "\u0645\u0635\u062f\u0631 \u0641\u064a\u0648 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/viu.cs3",
         "name": "viu"
     },
     {
-        "fileHash": "sha256-255a1c76c46d86c07ab8f72602904a13acd50a1407fbad35963ccf5304b1c07d",
+        "fileHash": "sha256-5409f344d744bf6de1e4f2fa1fc63e23a961278b4ba8eecc46ef2da7a609f1fa",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111127,
@@ -1248,17 +1248,17 @@
             "AnimeMovie",
             "Movie"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "witanime",
         "description": "\u0645\u0635\u062f\u0631 \u0631\u064a\u062a\u0648 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/witanime.cs3",
         "name": "witanime"
     },
     {
-        "fileHash": "sha256-bd5c980914ac5ec55cdb37c1a8671d391fc50b226441c36e3774458c28fe0ee0",
+        "fileHash": "sha256-498abe1303f04f5c71446846d8e70fb6743b622b5727bf79146fc288267b8a7d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
-        "fileSize": 1111176,
+        "fileSize": 1111177,
         "status": 1,
         "language": "ar",
         "authors": [
@@ -1269,14 +1269,14 @@
             "AnimeMovie",
             "Movie"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "witanime2",
         "description": "\u0645\u0635\u062f\u0631 \u0648\u064a\u062a\u0627 \u0623\u0646\u0645\u064a \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/witanime2.cs3",
         "name": "witanime2"
     },
     {
-        "fileHash": "sha256-3a84c23ea0d0933f8d8d9e4d69f4950de6073340507ff7affb6b638be47e3539",
+        "fileHash": "sha256-bffe715a948ed713ae45c8e5d0fe5c0bd1bdcc320dfc922c88bb2067aa608fdc",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111095,
@@ -1289,14 +1289,14 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "yadlov",
         "description": "\u0645\u0635\u062f\u0631 \u064a\u0627\u062f\u0644\u0627\u0641 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/yadlov.cs3",
         "name": "yadlov"
     },
     {
-        "fileHash": "sha256-d8fe98c7c8a26ac3a830398d5829fff9cb1a3d4d21b5ec587f98301184dfc85b",
+        "fileHash": "sha256-e683fc5f0ab98451716b1e9a88f10d61ffc90b34522714dfde51860aff92815d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111089,
@@ -1310,14 +1310,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "youtube",
         "description": "\u0645\u0635\u062f\u0631 \u064a\u0648\u062a\u064a\u0648\u0628 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/youtube.cs3",
         "name": "youtube"
     },
     {
-        "fileHash": "sha256-ce6582ce1cfc1d6e8eec5fa7245322a0495ddcfe620bbd45c98db50122bf71f7",
+        "fileHash": "sha256-dfd3218693dc5b978ce4bb8e2a9960389f08b9ed87d9a1768747fedfa4b74e20",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111101,
@@ -1331,14 +1331,14 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "yts",
         "description": "\u0645\u0635\u062f\u0631 YTS \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/yts.cs3",
         "name": "yts"
     },
     {
-        "fileHash": "sha256-be38b493fb2b3f505720a290a549304bd750375d7e9bed681b1c4677cd7cc98e",
+        "fileHash": "sha256-a6a5d8a935b0b580b6333e066d2101909effe7a3bffbc87e0487fe9381978edc",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/dzaouichat/orcagold-cloudstream",
         "fileSize": 1111067,
@@ -1352,7 +1352,7 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 4,
         "internalName": "zarflux",
         "description": "\u0645\u0635\u062f\u0631 \u0632\u0631\u0641\u0644\u0643\u0633 \u0645\u0646 \u0646\u0648\u0627\u0629 OrcaGold",
         "url": "https://raw.githubusercontent.com/dzaouichat/orcagold-cloudstream/builds/zarflux.cs3",
